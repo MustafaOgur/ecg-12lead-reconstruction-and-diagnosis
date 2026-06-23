@@ -1,0 +1,83 @@
+{
+  "model": "HybridECGClassifier (Multi-branch CNN + BiLSTM + Transformer)",
+  "dataset": "PTB-XL (500Hz, 5000 samples, 12-lead)",
+  "n_labels": 5,
+  "label_names": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "n_folds": 5,
+  "config": {
+    "CH": 64,
+    "N_HEADS": 8,
+    "BILSTM_HIDDEN": 128,
+    "DROPOUT": 0.3,
+    "BATCH_SIZE": 32,
+    "LR": 0.001,
+    "LABEL_SMOOTH": 0.1
+  },
+  "fold_results": [
+    {
+      "AUC": 0.9241259118297288,
+      "F1": 0.666499871899157,
+      "Precision": 0.5744515446467255,
+      "Recall": 0.9113161924729722,
+      "Accuracy": 0.3040490797546012,
+      "fold": 1,
+      "best_epoch": 6
+    },
+    {
+      "AUC": 0.9221493173332076,
+      "F1": 0.6921430141045797,
+      "Precision": 0.5975376977224014,
+      "Recall": 0.8904500258140959,
+      "Accuracy": 0.41374233128834353,
+      "fold": 2,
+      "best_epoch": 11
+    },
+    {
+      "AUC": 0.9201341872988603,
+      "F1": 0.6614192062227053,
+      "Precision": 0.5521556669828955,
+      "Recall": 0.914452626456228,
+      "Accuracy": 0.3354601226993865,
+      "fold": 3,
+      "best_epoch": 6
+    },
+    {
+      "AUC": 0.9312937145116443,
+      "F1": 0.7142206513146929,
+      "Precision": 0.6263866575299761,
+      "Recall": 0.8831385740207596,
+      "Accuracy": 0.4641629847815415,
+      "fold": 4,
+      "best_epoch": 10
+    },
+    {
+      "AUC": 0.9291537251105785,
+      "F1": 0.691327511224734,
+      "Precision": 0.6084995199280725,
+      "Recall": 0.8901956534900926,
+      "Accuracy": 0.406480117820324,
+      "fold": 5,
+      "best_epoch": 7
+    }
+  ],
+  "mean_metrics": {
+    "AUC": 0.9254,
+    "F1": 0.6851,
+    "Precision": 0.5918,
+    "Recall": 0.8979,
+    "Accuracy": 0.3848
+  },
+  "std_metrics": {
+    "AUC": 0.0047,
+    "F1": 0.0215,
+    "Precision": 0.0291,
+    "Recall": 0.014,
+    "Accuracy": 0.0643
+  }
+}
