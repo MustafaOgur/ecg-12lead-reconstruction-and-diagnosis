@@ -1,0 +1,108 @@
+{
+  "NORM": {
+    "title": "Normal EKG",
+    "subtitle": "Kalp elektriksel aktivitesi normal sınırlar içinde",
+    "sections": [
+      {
+        "heading": "Ne Anlama Geliyor?",
+        "content": "EKG'niz normal sınırlar içinde değerlendirilmiştir. Kalbin elektriksel iletim sistemi düzenli çalışmakta, herhangi bir patolojik bulgu saptanmamaktadır."
+      },
+      {
+        "heading": "Belirtiler",
+        "content": "Normal EKG bulgusunda spesifik bir belirti beklenmez. Kalp ritminiz düzenli ve sağlıklı görünmektedir."
+      },
+      {
+        "heading": "Ne Yapmalısınız?",
+        "content": "Düzenli sağlık kontrolleri yaptırmaya devam edin. Dengeli beslenme, düzenli egzersiz ve sigara içmeme gibi sağlıklı yaşam alışkanlıklarını sürdürün."
+      }
+    ]
+  },
+  "MI": {
+    "title": "Miyokard Enfarktüsü",
+    "subtitle": "Kalp kasına giden kan akışının kesilmesi",
+    "sections": [
+      {
+        "heading": "Ne Anlama Geliyor?",
+        "content": "Koroner arterlerin tıkanması sonucu kalp kası hücrelerinin oksijensiz kalarak hasar görmesidir. Halk arasında kalp krizi olarak bilinir. Erken müdahale hayat kurtarır."
+      },
+      {
+        "heading": "Neden Olur?",
+        "content": "En sık neden damar duvarında biriken yağ plakları (ateroskleroz) üzerinde oluşan kan pıhtısıdır. Risk faktörleri: yüksek tansiyon, yüksek kolesterol, diyabet, sigara, obezite ve aile geçmişi."
+      },
+      {
+        "heading": "Belirtiler",
+        "content": "Göğüs ortasında baskı veya sıkışma hissi, sol kola, çeneye veya sırta yayılan ağrı, nefes darlığı, aşırı terleme, bulantı ve baş dönmesi görülebilir."
+      },
+      {
+        "heading": "Tedavi Yöntemleri",
+        "content": "Acil anjiyoplasti (balon ve stent ile damar açma), trombolitik ilaçlar, koroner bypass ameliyatı ve uzun vadeli ilaç tedavisi uygulanabilir. ACE inhibitörleri, beta blokerler ve kan sulandırıcılar yaygın kullanılan ilaçlardandır."
+      }
+    ]
+  },
+  "STTC": {
+    "title": "ST/T Değişikliği",
+    "subtitle": "EKG'de repolarizasyon bozukluğu",
+    "sections": [
+      {
+        "heading": "Ne Anlama Geliyor?",
+        "content": "ST segmenti veya T dalgasındaki değişiklikler, kalp kasının elektriksel iyileşme sürecinde bir anormalliğe işaret eder. Hafif ve geçici olabileceği gibi ciddi bir durumun habercisi de olabilir."
+      },
+      {
+        "heading": "Neden Olur?",
+        "content": "Koroner arter hastalığı ve iskemi, elektrolit bozuklukları (düşük potasyum veya magnezyum), bazı ilaçların etkisi, kalp kası iltihabı (miyokardit) ve hipertansiyon başlıca nedenler arasındadır."
+      },
+      {
+        "heading": "Belirtiler",
+        "content": "Bazı hastalarda hiç belirti olmayabilir. Diğerlerinde efor veya stresle ortaya çıkan göğüs ağrısı, çarpıntı, nefes darlığı ve yorgunluk görülebilir."
+      },
+      {
+        "heading": "Tedavi Yöntemleri",
+        "content": "Altta yatan nedene göre belirlenir. Elektrolit dengesizliği düzeltilir, iskemi varsa koroner tedavi planlanır. Kardiyolog takibi ve gerekirse efor testi, ekokardiyografi gibi ileri tetkikler önerilir."
+      }
+    ]
+  },
+  "CD": {
+    "title": "İletim Bozukluğu",
+    "subtitle": "Kalp elektrik iletim sisteminde gecikme veya blok",
+    "sections": [
+      {
+        "heading": "Ne Anlama Geliyor?",
+        "content": "Kalbin elektrik sinyali normal yollardan geçemediğinde veya geciktiğinde iletim bozukluğu ortaya çıkar. Dal blokları ve AV bloklar bu gruba girer. Hafif formları genellikle iyi huyludur."
+      },
+      {
+        "heading": "Neden Olur?",
+        "content": "Koroner arter hastalığı, geçirilmiş kalp krizi, hipertansiyon, kalp kapak hastalıkları, yaşlanma süreci, bazı ilaçlar (beta blokerler, dijital) ve doğumsal kalp anomalileri sayılabilir."
+      },
+      {
+        "heading": "Belirtiler",
+        "content": "Çoğu hastada herhangi bir belirti yoktur ve tesadüfen saptanır. Bazen çarpıntı, baş dönmesi, bayılma eğilimi ve efor kapasitesinde azalma yaşanabilir."
+      },
+      {
+        "heading": "Tedavi Yöntemleri",
+        "content": "Hafif iletim bozuklukları genellikle tedavi gerektirmez, yalnızca izlenir. Ciddi yavaş kalp atışı veya tekrarlayan bayılma durumunda kalıcı pacemaker (kalp pili) takılabilir. Altta yatan hastalığın tedavisi önceliklidir."
+      }
+    ]
+  },
+  "HYP": {
+    "title": "Hipertrofi",
+    "subtitle": "Kalp kası duvarının anormal kalınlaşması",
+    "sections": [
+      {
+        "heading": "Ne Anlama Geliyor?",
+        "content": "Kalp kası hücrelerinin büyümesi sonucu kalp duvarının kalınlaşmasıdır. En sık sol ventrikül hipertrofisi görülür. Yıllarca yüksek basınca çalışan kalp kasının adaptasyonudur, ancak uzun vadede risk oluşturabilir."
+      },
+      {
+        "heading": "Neden Olur?",
+        "content": "En yaygın neden kontrol altına alınamamış yüksek tansiyondur. Aort kapak darlığı, hipertrofik kardiyomiyopati (genetik), uzun süreli yoğun spor (atletik kalp) ve obezite de hipertrofiye yol açabilir."
+      },
+      {
+        "heading": "Belirtiler",
+        "content": "Erken dönemde belirti olmayabilir. İlerledikçe efor sırasında nefes darlığı, göğüs ağrısı, çarpıntı ve baş dönmesi görülebilir. Ciddi vakalarda kalp yetmezliği riski artabilir."
+      },
+      {
+        "heading": "Tedavi Yöntemleri",
+        "content": "Yüksek tansiyonun ilaçla kontrol altına alınması en önemli adımdır. ACE inhibitörleri, ARB'ler ve kalsiyum kanal blokerleri kullanılır. Kapak hastalığı varsa cerrahi gerekebilir. Tuz kısıtlaması, kilo kontrolü ve düzenli kardiyolog takibi önerilir."
+      }
+    ]
+  }
+}
