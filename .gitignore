@@ -1,0 +1,45 @@
+# ===== Node / Expo (ecg_app) =====
+node_modules/
+.expo/
+dist/
+web-build/
+.metro-health-check*
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Generated native folders
+/ecg_app/ios/
+/ecg_app/android/
+
+# ===== Python (Classifier / Reconstruction / ai_models_api) =====
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# ===== Environment / secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Editor / tooling =====
+.vscode/
+.idea/
+.claude/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
